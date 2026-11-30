@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.11.30-141135",
-  "generated": "2026-11-30T09:11:35.618189Z",
+  "release": "r2026.11.30-155550",
+  "generated": "2026-11-30T10:55:50.8979776Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -50,10 +50,11 @@
     },
     {
       "path": "2022/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/96dfd4c461f6ffc3f5aa562f784ae54bc9022772da30eda519f010c1ff324af8",
-      "sha256": "96dfd4c461f6ffc3f5aa562f784ae54bc9022772da30eda519f010c1ff324af8",
-      "size": 194560,
-      "version": "2.26.1029.970"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f9137543e7eeab099f12c3960ad3d648c726df79790b3b3c5fe517976eee363e",
+      "sha256": "f9137543e7eeab099f12c3960ad3d648c726df79790b3b3c5fe517976eee363e",
+      "size": 197120,
+      "version": "2.26.1130.921",
+      "commit": "4a5d1e379ebcbb6d28d7786c04f438e20641295f"
     },
     {
       "path": "2022/TNov/TNovCommon.dll",
@@ -192,10 +193,11 @@
     },
     {
       "path": "2027/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/27393be79f3326de1f3c40c358d08b939acf6ba9cbdd4541e28444eeaab28643",
-      "sha256": "27393be79f3326de1f3c40c358d08b939acf6ba9cbdd4541e28444eeaab28643",
-      "size": 195072,
-      "version": "2.26.1029.970"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f07b31895914707c422bec9dfa66e74528271803be5f34aaaf2b9730f879ebc1",
+      "sha256": "f07b31895914707c422bec9dfa66e74528271803be5f34aaaf2b9730f879ebc1",
+      "size": 197632,
+      "version": "2.26.1130.921",
+      "commit": "4a5d1e379ebcbb6d28d7786c04f438e20641295f"
     },
     {
       "path": "2027/TNov/TNovCommon.dll",
@@ -1241,9 +1243,9 @@
     },
     {
       "path": "releases",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/1f253edcbc5576f85a8b3d827f6cf63750f2debe71c17c9ca7066667b58449f7",
-      "sha256": "1f253edcbc5576f85a8b3d827f6cf63750f2debe71c17c9ca7066667b58449f7",
-      "size": 82651
+      "url": "https://tnov.pm-nova.ru/dist/blobs/ebd22ae6d1fc2e67dde054156536f57b5034c18f00012aefe036ba5c2a87b246",
+      "sha256": "ebd22ae6d1fc2e67dde054156536f57b5034c18f00012aefe036ba5c2a87b246",
+      "size": 82817
     }
   ]
 }
