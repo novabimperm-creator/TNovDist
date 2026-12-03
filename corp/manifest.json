@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.03-100743",
-  "generated": "2026-12-03T05:07:43.8062584Z",
+  "release": "r2026.12.03-134905",
+  "generated": "2026-12-03T08:49:06.0320159Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -28,10 +28,10 @@
     },
     {
       "path": "2022/TNov/TNovApi.Client.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/7374a639adcc176e9e85e5b1a4256bbc0c67ca0089d27cae14d76367e0f4ccdd",
-      "sha256": "7374a639adcc176e9e85e5b1a4256bbc0c67ca0089d27cae14d76367e0f4ccdd",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/19d99f001e0091ff337b4e7c3e94c382c3638ed92267729836fee5023f5cacfd",
+      "sha256": "19d99f001e0091ff337b4e7c3e94c382c3638ed92267729836fee5023f5cacfd",
       "size": 71168,
-      "version": "1.26.1029.1610"
+      "version": "1.26.1203.1331"
     },
     {
       "path": "2022/TNov/TNovApp.dll",
@@ -172,10 +172,10 @@
     },
     {
       "path": "2027/TNov/TNovApi.Client.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/1233a4ac1ce6108046a7e398c07b0f17dd5ad2456ce77e75b00c7c9b88372093",
-      "sha256": "1233a4ac1ce6108046a7e398c07b0f17dd5ad2456ce77e75b00c7c9b88372093",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a28c246523954b25a1731b5df96228c564bfde9fb3f323f30bb1e397bab6c08d",
+      "sha256": "a28c246523954b25a1731b5df96228c564bfde9fb3f323f30bb1e397bab6c08d",
       "size": 71168,
-      "version": "1.26.1029.1610"
+      "version": "1.26.1203.1331"
     },
     {
       "path": "2027/TNov/TNovApp.dll",
@@ -591,15 +591,15 @@
     },
     {
       "path": "navis/2020/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2020/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2020/Images/Issues16.png",
@@ -612,6 +612,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2020/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2020/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2020/Images/Talan16.png",
@@ -627,22 +639,22 @@
     },
     {
       "path": "navis/2020/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2020/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2020/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2020/TalanNw.Batch.exe",
@@ -664,23 +676,36 @@
       "size": 174
     },
     {
+      "path": "navis/2020/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2020/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2020/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/3af1b03d377b0e07286e2bc2c5dbfc690725105d3fdc80e88d784d0c9d567d6f",
-      "sha256": "3af1b03d377b0e07286e2bc2c5dbfc690725105d3fdc80e88d784d0c9d567d6f",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a20f10f6f18718b2b6e5aa0deb798b0b87377c59a0e6a8e854d6b96518923c02",
+      "sha256": "a20f10f6f18718b2b6e5aa0deb798b0b87377c59a0e6a8e854d6b96518923c02",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2021/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2021/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2021/Images/Issues16.png",
@@ -693,6 +718,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2021/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2021/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2021/Images/Talan16.png",
@@ -708,22 +745,22 @@
     },
     {
       "path": "navis/2021/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2021/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2021/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2021/TalanNw.Batch.exe",
@@ -745,23 +782,36 @@
       "size": 174
     },
     {
+      "path": "navis/2021/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2021/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2021/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/2b21a205f8ffcc57932bd96b4217783c8d2bd3e4a89aeee7f33c84c8566585bc",
-      "sha256": "2b21a205f8ffcc57932bd96b4217783c8d2bd3e4a89aeee7f33c84c8566585bc",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/42c625beeaab400b3df629314a7d448a73611b2cdd93a19948b8d9ceb63ac098",
+      "sha256": "42c625beeaab400b3df629314a7d448a73611b2cdd93a19948b8d9ceb63ac098",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2022/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2022/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2022/Images/Issues16.png",
@@ -774,6 +824,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2022/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2022/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2022/Images/Talan16.png",
@@ -789,22 +851,22 @@
     },
     {
       "path": "navis/2022/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2022/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2022/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2022/TalanNw.Batch.exe",
@@ -826,23 +888,36 @@
       "size": 174
     },
     {
+      "path": "navis/2022/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2022/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2022/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/9ca77cc576e81b01aad0cc9d16ebdf2db7697540e0be93773af957a550646587",
-      "sha256": "9ca77cc576e81b01aad0cc9d16ebdf2db7697540e0be93773af957a550646587",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/4b98ab8d7bd1d02a997d1e325a3de4b51c73587bea5e1ce5cc5e3fb12c785e49",
+      "sha256": "4b98ab8d7bd1d02a997d1e325a3de4b51c73587bea5e1ce5cc5e3fb12c785e49",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2023/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2023/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2023/Images/Issues16.png",
@@ -855,6 +930,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2023/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2023/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2023/Images/Talan16.png",
@@ -870,22 +957,22 @@
     },
     {
       "path": "navis/2023/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2023/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2023/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2023/TalanNw.Batch.exe",
@@ -907,23 +994,36 @@
       "size": 174
     },
     {
+      "path": "navis/2023/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2023/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2023/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/db8fec105112c9f1d57f0e9a53e9a1478a5fae7e0299301f5989ab6e000c15e3",
-      "sha256": "db8fec105112c9f1d57f0e9a53e9a1478a5fae7e0299301f5989ab6e000c15e3",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/71ad146dd524be6df82ff93fccd425ae2eaf757ec7be7ba9194d92146b104279",
+      "sha256": "71ad146dd524be6df82ff93fccd425ae2eaf757ec7be7ba9194d92146b104279",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2024/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2024/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2024/Images/Issues16.png",
@@ -936,6 +1036,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2024/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2024/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2024/Images/Talan16.png",
@@ -951,22 +1063,22 @@
     },
     {
       "path": "navis/2024/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2024/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2024/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2024/TalanNw.Batch.exe",
@@ -988,23 +1100,36 @@
       "size": 174
     },
     {
+      "path": "navis/2024/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2024/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2024/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/b6c4160ea9f01b5a08d91325accc678fb1c8e510b5843e3cd605cec22ff8207a",
-      "sha256": "b6c4160ea9f01b5a08d91325accc678fb1c8e510b5843e3cd605cec22ff8207a",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0f3e156efb599c08a2860f776221f3cfdfa36b0d853ae9fb133174417a42daf4",
+      "sha256": "0f3e156efb599c08a2860f776221f3cfdfa36b0d853ae9fb133174417a42daf4",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2025/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2025/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2025/Images/Issues16.png",
@@ -1017,6 +1142,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2025/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2025/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2025/Images/Talan16.png",
@@ -1032,22 +1169,22 @@
     },
     {
       "path": "navis/2025/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2025/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2025/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2025/TalanNw.Batch.exe",
@@ -1069,23 +1206,36 @@
       "size": 174
     },
     {
+      "path": "navis/2025/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2025/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2025/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/419efd93c6fbe4e3733e744e671e9050767329dfb5896127cce59bfef89c1379",
-      "sha256": "419efd93c6fbe4e3733e744e671e9050767329dfb5896127cce59bfef89c1379",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0ddafd52cc59dc209c7f797c0bd91ee3293bdd0c41fbe496e588da480977dc1a",
+      "sha256": "0ddafd52cc59dc209c7f797c0bd91ee3293bdd0c41fbe496e588da480977dc1a",
+      "size": 624128,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2026/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2026/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2026/Images/Issues16.png",
@@ -1098,6 +1248,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2026/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2026/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2026/Images/Talan16.png",
@@ -1113,22 +1275,22 @@
     },
     {
       "path": "navis/2026/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2026/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2026/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2026/TalanNw.Batch.exe",
@@ -1150,23 +1312,36 @@
       "size": 174
     },
     {
+      "path": "navis/2026/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2026/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2026/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/1115f3ccd497cc8d5e3bac796201d4c98d4353cab24bfb292d8f4f963e3a022d",
-      "sha256": "1115f3ccd497cc8d5e3bac796201d4c98d4353cab24bfb292d8f4f963e3a022d",
-      "size": 363008,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/b03a41f4865c43087b7e747778acbf5cdf9455936d61000442bd0507a922f4bb",
+      "sha256": "b03a41f4865c43087b7e747778acbf5cdf9455936d61000442bd0507a922f4bb",
+      "size": 624640,
+      "version": "0.10.0"
     },
     {
       "path": "navis/2027/en-US/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2027/en-US/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2027/Images/Issues16.png",
@@ -1179,6 +1354,18 @@
       "url": "https://tnov.pm-nova.ru/dist/blobs/d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "sha256": "d587bfc162b0de60917b3a679fbf2a79182bd42f5abb29bb83100f6e8a906d72",
       "size": 1672
+    },
+    {
+      "path": "navis/2027/Images/Neural16.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "sha256": "0795bb1da70cd40105f9e92c4e0f7aff5f11562f64d5d835854337f8e7274619",
+      "size": 557
+    },
+    {
+      "path": "navis/2027/Images/Neural32.png",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "sha256": "d2cd943e3abb623ab0c4fb2af6a58ef589495900c2bb408208d38ce495df457c",
+      "size": 842
     },
     {
       "path": "navis/2027/Images/Talan16.png",
@@ -1194,22 +1381,22 @@
     },
     {
       "path": "navis/2027/Newtonsoft.Json.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "sha256": "e1e27af7b07eeedf5ce71a9255f0422816a6fc5849a483c6714e1b472044fa9d",
-      "size": 711952,
-      "version": "13.0.3+0a2e291c0d9c0c7675d445703e51750363a549ef"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "sha256": "f0c07af0e84d4dd4da4bd7823ba4535bc0481b3bf623ed40b659b68147a6bb75",
+      "size": 721320,
+      "version": "13.0.4+4e13299d4b0ec96bd4df9954ef646bd2d1b5bf2a"
     },
     {
       "path": "navis/2027/ru-RU/TNovRibbon.name",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "sha256": "73e3601f7d48b67372ae118c0427e6719d34f9852be2e2933a577d8141df9ca9",
-      "size": 596
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "sha256": "f91f1dc699352c5bd4b10879b62f609f79985e13acf7abf26a46176954978c89",
+      "size": 895
     },
     {
       "path": "navis/2027/ru-RU/TNovRibbon.xaml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "sha256": "d13c3bc31920ebff81672ca26e15c57e1b527630b0de0ce6a16f93e69b911634",
-      "size": 1667
+      "url": "https://tnov.pm-nova.ru/dist/blobs/462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "sha256": "462a9ee9a625d3954221a3ba5e499fc67f8522abbdb2bb82bba6b56361388e7e",
+      "size": 2306
     },
     {
       "path": "navis/2027/TalanNw.Batch.exe",
@@ -1231,17 +1418,30 @@
       "size": 174
     },
     {
+      "path": "navis/2027/TNovApi.Client.dll",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "sha256": "a55aa208b3597ef44f2b1a6876f547e776ea7cf0d28b870b64f57e668c6f6fa6",
+      "size": 65536,
+      "version": "1.26.1203.932"
+    },
+    {
+      "path": "navis/2027/TNovApi.Client.xml",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "sha256": "80b754cc4357524692d537e694c6ed605390f717ecf2ac0a25f1fc18eafbe32a",
+      "size": 19554
+    },
+    {
       "path": "navis/2027/TNovPro.Issues.Navisworks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/6a95e2ba7a2ab8f11346917d008cf58d1df008486e81c4df09bca88dde5e00fe",
-      "sha256": "6a95e2ba7a2ab8f11346917d008cf58d1df008486e81c4df09bca88dde5e00fe",
-      "size": 363520,
-      "version": "0.9.1"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/e5ad0fc8dd8f8b2beb77e2a654f77270d8e026d8e02045f945c7f6311358dcf6",
+      "sha256": "e5ad0fc8dd8f8b2beb77e2a654f77270d8e026d8e02045f945c7f6311358dcf6",
+      "size": 624640,
+      "version": "0.10.0"
     },
     {
       "path": "navis/PackageContents.xml",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/4504d474899caa1069b12ab959e49242a74071b87423f9d3674fb30e6f08db2d",
-      "sha256": "4504d474899caa1069b12ab959e49242a74071b87423f9d3674fb30e6f08db2d",
-      "size": 3004
+      "url": "https://tnov.pm-nova.ru/dist/blobs/1a3965b2a2189ae351a3c9a9988d54d3a1375ecb74bfd645561807f100d62f54",
+      "sha256": "1a3965b2a2189ae351a3c9a9988d54d3a1375ecb74bfd645561807f100d62f54",
+      "size": 3005
     },
     {
       "path": "releases",
