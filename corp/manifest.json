@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.03-134905",
-  "generated": "2026-12-03T08:49:06.0320159Z",
+  "release": "r2026.12.03-155916",
+  "generated": "2026-12-03T10:59:16.6151212Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -35,11 +35,11 @@
     },
     {
       "path": "2022/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/974c728790524609d377981c1d5e60e50833ab8ed4c9aae2f474caa96ab08b0f",
-      "sha256": "974c728790524609d377981c1d5e60e50833ab8ed4c9aae2f474caa96ab08b0f",
-      "size": 824320,
-      "version": "5.26.1203.592",
-      "commit": "a00a360916e8f262a4c5baa6363d5093c316e332"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/097f086bf498eb6ecf34ea2342941f2e55b5da478947ca3de508a923d15aab20",
+      "sha256": "097f086bf498eb6ecf34ea2342941f2e55b5da478947ca3de508a923d15aab20",
+      "size": 824832,
+      "version": "5.26.1203.811",
+      "commit": "eaab3b9bd5796509a68f483f7f04a423933d59fb"
     },
     {
       "path": "2022/TNov/TNovBeams.dll",
@@ -179,11 +179,11 @@
     },
     {
       "path": "2027/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/aedc1f930188d6ba4dd45775819971f05bfdabe7433f476085ee8221a1df6d82",
-      "sha256": "aedc1f930188d6ba4dd45775819971f05bfdabe7433f476085ee8221a1df6d82",
-      "size": 830976,
-      "version": "5.26.1203.592",
-      "commit": "a00a360916e8f262a4c5baa6363d5093c316e332"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/4a85787c33cbee03d8b544920b3e335f21a27f79d93bbddf5f69a06f4058d6df",
+      "sha256": "4a85787c33cbee03d8b544920b3e335f21a27f79d93bbddf5f69a06f4058d6df",
+      "size": 831488,
+      "version": "5.26.1203.812",
+      "commit": "eaab3b9bd5796509a68f483f7f04a423933d59fb"
     },
     {
       "path": "2027/TNov/TNovBeams.dll",
@@ -398,10 +398,10 @@
     },
     {
       "path": "acad/R24/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/a632fe1ca45ff9e92a76476e3447b97f894c03382d6a848220f6a49acd11e109",
-      "sha256": "a632fe1ca45ff9e92a76476e3447b97f894c03382d6a848220f6a49acd11e109",
-      "size": 263680,
-      "version": "5.26.1203.591"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/858a462c1db4fa48bf388bc4394e3209d2b6121b3c8f545a7a2a02f647aef400",
+      "sha256": "858a462c1db4fa48bf388bc4394e3209d2b6121b3c8f545a7a2a02f647aef400",
+      "size": 264704,
+      "version": "5.26.1203.954"
     },
     {
       "path": "acad/R25/Microsoft.CodeAnalysis.CSharp.dll",
@@ -446,10 +446,10 @@
     },
     {
       "path": "acad/R25/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/426d678bb2661851367b53d13f83622c0b9823c4fca4911c0feaedd713df8e94",
-      "sha256": "426d678bb2661851367b53d13f83622c0b9823c4fca4911c0feaedd713df8e94",
-      "size": 266240,
-      "version": "5.26.1203.591"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/8c9e1c3d409d5247f5a5f8a7aac456a04ce3f4dc7f470378bce15bc380735f4d",
+      "sha256": "8c9e1c3d409d5247f5a5f8a7aac456a04ce3f4dc7f470378bce15bc380735f4d",
+      "size": 267264,
+      "version": "5.26.1203.954"
     },
     {
       "path": "acad/R26/Microsoft.CodeAnalysis.CSharp.dll",
@@ -494,10 +494,10 @@
     },
     {
       "path": "acad/R26/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/2ada2c7d7fd84f4fac1a40cef4bf6750896833f02edc336d9f189098b7c5c317",
-      "sha256": "2ada2c7d7fd84f4fac1a40cef4bf6750896833f02edc336d9f189098b7c5c317",
-      "size": 267264,
-      "version": "5.26.1203.591"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/9d1b931e87f0ba328ba7827ea0e1cdb0b0fde44e1349150398c9ddfc3dd86cdb",
+      "sha256": "9d1b931e87f0ba328ba7827ea0e1cdb0b0fde44e1349150398c9ddfc3dd86cdb",
+      "size": 267776,
+      "version": "5.26.1203.954"
     },
     {
       "path": "addin/TNov.addin",
