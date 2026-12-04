@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.03-160407",
-  "generated": "2026-12-03T11:04:07.7139133Z",
+  "release": "r2026.12.04-131558",
+  "generated": "2026-12-04T08:15:58.401549Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -35,11 +35,11 @@
     },
     {
       "path": "2022/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/097f086bf498eb6ecf34ea2342941f2e55b5da478947ca3de508a923d15aab20",
-      "sha256": "097f086bf498eb6ecf34ea2342941f2e55b5da478947ca3de508a923d15aab20",
-      "size": 824832,
-      "version": "5.26.1203.811",
-      "commit": "eaab3b9bd5796509a68f483f7f04a423933d59fb"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/6223f4dd6e7741db65bc4255e083e919ce8d8213e8b7602fe43e183919964eaa",
+      "sha256": "6223f4dd6e7741db65bc4255e083e919ce8d8213e8b7602fe43e183919964eaa",
+      "size": 827392,
+      "version": "5.26.1204.699",
+      "commit": "c70493b23f80bd4db606cdd882fdd4c09ac5d72a"
     },
     {
       "path": "2022/TNov/TNovBeams.dll",
@@ -58,10 +58,11 @@
     },
     {
       "path": "2022/TNov/TNovCommon.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/5accfd594df37d6474b583fc9769aeb7a1501aada516017b72a6b3419c44b818",
-      "sha256": "5accfd594df37d6474b583fc9769aeb7a1501aada516017b72a6b3419c44b818",
-      "size": 1414144,
-      "version": "2.26.1127.858"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/5a83f7fe47c050d9a0f0e5720510141ee964265131dae0e0f9617ea2efdda918",
+      "sha256": "5a83f7fe47c050d9a0f0e5720510141ee964265131dae0e0f9617ea2efdda918",
+      "size": 350208,
+      "version": "2.26.1204.699",
+      "commit": "c70493b23f80bd4db606cdd882fdd4c09ac5d72a"
     },
     {
       "path": "2022/TNov/TNovElectrical.dll",
@@ -179,11 +180,11 @@
     },
     {
       "path": "2027/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/4a85787c33cbee03d8b544920b3e335f21a27f79d93bbddf5f69a06f4058d6df",
-      "sha256": "4a85787c33cbee03d8b544920b3e335f21a27f79d93bbddf5f69a06f4058d6df",
-      "size": 831488,
-      "version": "5.26.1203.812",
-      "commit": "eaab3b9bd5796509a68f483f7f04a423933d59fb"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/1bcc661ddd2e7b7605b4ae896ff6739808468d786b4fefb38c0b82ca94a07b6f",
+      "sha256": "1bcc661ddd2e7b7605b4ae896ff6739808468d786b4fefb38c0b82ca94a07b6f",
+      "size": 834048,
+      "version": "5.26.1204.700",
+      "commit": "c70493b23f80bd4db606cdd882fdd4c09ac5d72a"
     },
     {
       "path": "2027/TNov/TNovBeams.dll",
@@ -202,10 +203,11 @@
     },
     {
       "path": "2027/TNov/TNovCommon.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/328e8c288265935e6734a8b97c2a83771fc7c06f32cb542f5261a40caf54f5c8",
-      "sha256": "328e8c288265935e6734a8b97c2a83771fc7c06f32cb542f5261a40caf54f5c8",
-      "size": 1418240,
-      "version": "2.26.1127.858"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/07190addae226b13e73fe5d0af51946fd4a962d0c130dc246bd13efd26b956e1",
+      "sha256": "07190addae226b13e73fe5d0af51946fd4a962d0c130dc246bd13efd26b956e1",
+      "size": 354304,
+      "version": "2.26.1204.699",
+      "commit": "c70493b23f80bd4db606cdd882fdd4c09ac5d72a"
     },
     {
       "path": "2027/TNov/TNovElectrical.dll",
@@ -1445,9 +1447,9 @@
     },
     {
       "path": "releases",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/143fdac00018ed3a8416ba4f6ee6ca7731889e9882d5d150144ebdf907b96279",
-      "sha256": "143fdac00018ed3a8416ba4f6ee6ca7731889e9882d5d150144ebdf907b96279",
-      "size": 83758
+      "url": "https://tnov.pm-nova.ru/dist/blobs/1bf32e00acf75167c01a40c95dd6ea4165f18eb7f62e6ef54f8b1b923484ae4b",
+      "sha256": "1bf32e00acf75167c01a40c95dd6ea4165f18eb7f62e6ef54f8b1b923484ae4b",
+      "size": 84030
     }
   ]
 }
