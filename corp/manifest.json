@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.04-131558",
-  "generated": "2026-12-04T08:15:58.401549Z",
+  "release": "r2026.12.07-111735",
+  "generated": "2026-12-07T06:17:35.1266253Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -115,10 +115,11 @@
     },
     {
       "path": "2022/TNov/TNovTasks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/0383147b2e48865aec98be54f327b5816478ba2d1942f9c3dda6e77ea6e19b57",
-      "sha256": "0383147b2e48865aec98be54f327b5816478ba2d1942f9c3dda6e77ea6e19b57",
-      "size": 392704,
-      "version": "3.26.1113.818"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/8d55eb0d68281f20c54261da3375aa0db65ba8789077111a60745fca2f6d4e0e",
+      "sha256": "8d55eb0d68281f20c54261da3375aa0db65ba8789077111a60745fca2f6d4e0e",
+      "size": 393216,
+      "version": "3.26.1207.673",
+      "commit": "945bbe6006a15e0acd67bba25ebcad9802eee959"
     },
     {
       "path": "2022/TNov/TNovUtils.dll",
@@ -260,10 +261,11 @@
     },
     {
       "path": "2027/TNov/TNovTasks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/6e32f87d49a300d6709c2842530d340edad87ddd7b18033ce6b6b85a6398940f",
-      "sha256": "6e32f87d49a300d6709c2842530d340edad87ddd7b18033ce6b6b85a6398940f",
-      "size": 393728,
-      "version": "3.26.1113.818"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d17c6b09942b7c148df680d71aa33850bbb4f511b970edc24efad193d058e30c",
+      "sha256": "d17c6b09942b7c148df680d71aa33850bbb4f511b970edc24efad193d058e30c",
+      "size": 394240,
+      "version": "3.26.1207.673",
+      "commit": "945bbe6006a15e0acd67bba25ebcad9802eee959"
     },
     {
       "path": "2027/TNov/TNovUtils.dll",
@@ -1447,9 +1449,9 @@
     },
     {
       "path": "releases",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/1bf32e00acf75167c01a40c95dd6ea4165f18eb7f62e6ef54f8b1b923484ae4b",
-      "sha256": "1bf32e00acf75167c01a40c95dd6ea4165f18eb7f62e6ef54f8b1b923484ae4b",
-      "size": 84030
+      "url": "https://tnov.pm-nova.ru/dist/blobs/1535fed34417bb8b2f5b30efb5cd9bf9fd049bb8fd551586673eff2366830e6a",
+      "sha256": "1535fed34417bb8b2f5b30efb5cd9bf9fd049bb8fd551586673eff2366830e6a",
+      "size": 84199
     }
   ]
 }
