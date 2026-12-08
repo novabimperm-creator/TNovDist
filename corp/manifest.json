@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.07-133243",
-  "generated": "2026-12-07T08:32:43.2722126Z",
+  "release": "r2026.12.08-092554",
+  "generated": "2026-12-08T04:25:54.2524714Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -50,11 +50,11 @@
     },
     {
       "path": "2022/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/bc2181b01d9115437d3575681c1fdaeecfb2580f3e38be6ed3bbe5d7200112e9",
-      "sha256": "bc2181b01d9115437d3575681c1fdaeecfb2580f3e38be6ed3bbe5d7200112e9",
-      "size": 197120,
-      "version": "2.26.1202.831",
-      "commit": "1fe6445ab96a8c5c0f5f39805bba967fcda192d7"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/9c7a0f736a35f4f888a2af308fafad3f4699b6ee8c48180b8de3825e565058de",
+      "sha256": "9c7a0f736a35f4f888a2af308fafad3f4699b6ee8c48180b8de3825e565058de",
+      "size": 197632,
+      "version": "2.26.1207.930",
+      "commit": "dacc7b105e8553cf3859ec7131cb94aaea2de97f"
     },
     {
       "path": "2022/TNov/TNovCommon.dll",
@@ -197,11 +197,11 @@
     },
     {
       "path": "2027/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/5ad73f547b5d138967cc1c84d57001d9083f066d3d1a02345e6043e05dee1639",
-      "sha256": "5ad73f547b5d138967cc1c84d57001d9083f066d3d1a02345e6043e05dee1639",
-      "size": 197632,
-      "version": "2.26.1202.831",
-      "commit": "1fe6445ab96a8c5c0f5f39805bba967fcda192d7"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/9e21bc3fbc34c83e8849ac52763233712f29e83177eaa30289f899a4c75a73c5",
+      "sha256": "9e21bc3fbc34c83e8849ac52763233712f29e83177eaa30289f899a4c75a73c5",
+      "size": 198144,
+      "version": "2.26.1207.930",
+      "commit": "dacc7b105e8553cf3859ec7131cb94aaea2de97f"
     },
     {
       "path": "2027/TNov/TNovCommon.dll",
