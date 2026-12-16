@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.16-101840",
-  "generated": "2026-12-16T05:18:40.9931663Z",
+  "release": "r2026.12.16-103506",
+  "generated": "2026-12-16T05:35:06.2846456Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -410,10 +410,10 @@
     },
     {
       "path": "acad/R24/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/858a462c1db4fa48bf388bc4394e3209d2b6121b3c8f545a7a2a02f647aef400",
-      "sha256": "858a462c1db4fa48bf388bc4394e3209d2b6121b3c8f545a7a2a02f647aef400",
-      "size": 264704,
-      "version": "5.26.1203.954"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/e028902aae8c395f946772d86977217f8f72af6b217c7699b78b29d948e018c5",
+      "sha256": "e028902aae8c395f946772d86977217f8f72af6b217c7699b78b29d948e018c5",
+      "size": 269312,
+      "version": "5.26.1216.628"
     },
     {
       "path": "acad/R25/Microsoft.CodeAnalysis.CSharp.dll",
@@ -458,10 +458,10 @@
     },
     {
       "path": "acad/R25/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/8c9e1c3d409d5247f5a5f8a7aac456a04ce3f4dc7f470378bce15bc380735f4d",
-      "sha256": "8c9e1c3d409d5247f5a5f8a7aac456a04ce3f4dc7f470378bce15bc380735f4d",
-      "size": 267264,
-      "version": "5.26.1203.954"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/804a52e6475eae571767fc09f883b416d5316a76c4f5df4f5b20ce42668811d9",
+      "sha256": "804a52e6475eae571767fc09f883b416d5316a76c4f5df4f5b20ce42668811d9",
+      "size": 271872,
+      "version": "5.26.1216.628"
     },
     {
       "path": "acad/R26/Microsoft.CodeAnalysis.CSharp.dll",
@@ -506,10 +506,10 @@
     },
     {
       "path": "acad/R26/TNovCAD.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/9d1b931e87f0ba328ba7827ea0e1cdb0b0fde44e1349150398c9ddfc3dd86cdb",
-      "sha256": "9d1b931e87f0ba328ba7827ea0e1cdb0b0fde44e1349150398c9ddfc3dd86cdb",
-      "size": 267776,
-      "version": "5.26.1203.954"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/ab789e0e72d6e93fde25a6fa1f6826a43eabdd42189d0a3b391cb9e5be7adef2",
+      "sha256": "ab789e0e72d6e93fde25a6fa1f6826a43eabdd42189d0a3b391cb9e5be7adef2",
+      "size": 272384,
+      "version": "5.26.1216.628"
     },
     {
       "path": "addin/TNov.addin",
