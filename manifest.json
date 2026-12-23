@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "personal",
-  "release": "r2026.12.23-103931",
-  "generated": "2026-12-23T05:39:41.0080414Z",
+  "release": "r2026.12.23-151335",
+  "generated": "2026-12-23T10:13:45.1856624Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -35,11 +35,11 @@
     },
     {
       "path": "2022/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/8fcfcf2e22e87433bbf5974e6ed829ad2e02f1f7790df3f65cfe32fe677a5157",
-      "sha256": "8fcfcf2e22e87433bbf5974e6ed829ad2e02f1f7790df3f65cfe32fe677a5157",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/7acdcff4ab987871aa48176861ea72da77435e1ee6fab5d59e9f917191f98fd6",
+      "sha256": "7acdcff4ab987871aa48176861ea72da77435e1ee6fab5d59e9f917191f98fd6",
       "size": 871936,
-      "version": "5.26.1217.954",
-      "commit": "51576275f0a0693eee6e9a030b090c0e3d5eb022"
+      "version": "5.26.1223.865",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2022/TNov/TNovBeams.dll",
@@ -50,11 +50,11 @@
     },
     {
       "path": "2022/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/85ba04d53ef46fe954bfb6fb1407efbbbede6e6d668875c0d349f1c624db33b8",
-      "sha256": "85ba04d53ef46fe954bfb6fb1407efbbbede6e6d668875c0d349f1c624db33b8",
-      "size": 286720,
-      "version": "2.26.1216.606",
-      "commit": "acd4a207431bb9cf4be622bd215d5305dd6fb4e2"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/9153041a0ede013bcd2c08891d4ef8cfd694ba02113eb948e34940e3f0affa71",
+      "sha256": "9153041a0ede013bcd2c08891d4ef8cfd694ba02113eb948e34940e3f0affa71",
+      "size": 287232,
+      "version": "2.26.1223.904",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2022/TNov/TNovCommon.dll",
@@ -118,11 +118,11 @@
     },
     {
       "path": "2022/TNov/TNovTasks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/8d55eb0d68281f20c54261da3375aa0db65ba8789077111a60745fca2f6d4e0e",
-      "sha256": "8d55eb0d68281f20c54261da3375aa0db65ba8789077111a60745fca2f6d4e0e",
-      "size": 393216,
-      "version": "3.26.1207.673",
-      "commit": "945bbe6006a15e0acd67bba25ebcad9802eee959"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/b5484e5b87b3295c4f959acbe76aadb87739d1089c50c16403782ef023548e97",
+      "sha256": "b5484e5b87b3295c4f959acbe76aadb87739d1089c50c16403782ef023548e97",
+      "size": 402944,
+      "version": "3.26.1223.865",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2022/TNov/TNovUtils.dll",
@@ -156,10 +156,11 @@
     },
     {
       "path": "2022/TNov/TNovViewsSheets.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/7a4bcf9bf4312cc953b07a0cdc02139ee7625f2627f8778a7224c04f730161cb",
-      "sha256": "7a4bcf9bf4312cc953b07a0cdc02139ee7625f2627f8778a7224c04f730161cb",
-      "size": 1210368,
-      "version": "2.26.1126.989"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/a2cbed7d1c3e0694057bf0bd826f5a93ca4b098e98873bf8ab46d6c66cbdf320",
+      "sha256": "a2cbed7d1c3e0694057bf0bd826f5a93ca4b098e98873bf8ab46d6c66cbdf320",
+      "size": 1235456,
+      "version": "2.26.1223.909",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2027/TNov/Npgsql.dll",
@@ -185,11 +186,11 @@
     },
     {
       "path": "2027/TNov/TNovApp.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/cb0be21df08a24dd3be5cc404cfe5104e254e63c46c26cb5d9636795ee39143d",
-      "sha256": "cb0be21df08a24dd3be5cc404cfe5104e254e63c46c26cb5d9636795ee39143d",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/85825d1b5e16db080cc785544cc0f9ae1f6227d95a27ff6a711e6b7aa00258e7",
+      "sha256": "85825d1b5e16db080cc785544cc0f9ae1f6227d95a27ff6a711e6b7aa00258e7",
       "size": 878592,
-      "version": "5.26.1217.954",
-      "commit": "51576275f0a0693eee6e9a030b090c0e3d5eb022"
+      "version": "5.26.1223.866",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2027/TNov/TNovBeams.dll",
@@ -200,11 +201,11 @@
     },
     {
       "path": "2027/TNov/TNovBIMUtils.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/6f43639bde226da9a4f17849bfbd370e6480f5e837b8b1244c15673d6da8d9f6",
-      "sha256": "6f43639bde226da9a4f17849bfbd370e6480f5e837b8b1244c15673d6da8d9f6",
-      "size": 287744,
-      "version": "2.26.1216.607",
-      "commit": "acd4a207431bb9cf4be622bd215d5305dd6fb4e2"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/cb7c6256c6ab35b8f153eb18c92d6cd06091543b7b4ab9758be6cd37a58d5470",
+      "sha256": "cb7c6256c6ab35b8f153eb18c92d6cd06091543b7b4ab9758be6cd37a58d5470",
+      "size": 288256,
+      "version": "2.26.1223.904",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2027/TNov/TNovCommon.dll",
@@ -268,11 +269,11 @@
     },
     {
       "path": "2027/TNov/TNovTasks.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d17c6b09942b7c148df680d71aa33850bbb4f511b970edc24efad193d058e30c",
-      "sha256": "d17c6b09942b7c148df680d71aa33850bbb4f511b970edc24efad193d058e30c",
-      "size": 394240,
-      "version": "3.26.1207.673",
-      "commit": "945bbe6006a15e0acd67bba25ebcad9802eee959"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/bbee696205682041b5d96be6a87e2670d77e483fd649c4c875fc00fc24bc1e46",
+      "sha256": "bbee696205682041b5d96be6a87e2670d77e483fd649c4c875fc00fc24bc1e46",
+      "size": 403968,
+      "version": "3.26.1223.865",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "2027/TNov/TNovUtils.dll",
@@ -306,10 +307,11 @@
     },
     {
       "path": "2027/TNov/TNovViewsSheets.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/44a473d5a4fb71d6cbc7751363bcfcab853ed39aaf9b9eb7407b8077553f858d",
-      "sha256": "44a473d5a4fb71d6cbc7751363bcfcab853ed39aaf9b9eb7407b8077553f858d",
-      "size": 1204224,
-      "version": "2.26.1126.990"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d1112c9044464c32b047d490ffb253b730380add32827e5d941200a79520dbf0",
+      "sha256": "d1112c9044464c32b047d490ffb253b730380add32827e5d941200a79520dbf0",
+      "size": 1229312,
+      "version": "2.26.1223.909",
+      "commit": "9e171b0da16658e91e63200cadacf1f12e8dfb25"
     },
     {
       "path": "acad/PackageContents.xml",
@@ -1457,9 +1459,9 @@
     },
     {
       "path": "releases",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/d329572e17e14395d8620ea68d3e27fbbde7abf901c02dc764be7989422bfd6a",
-      "sha256": "d329572e17e14395d8620ea68d3e27fbbde7abf901c02dc764be7989422bfd6a",
-      "size": 86765
+      "url": "https://tnov.pm-nova.ru/dist/blobs/523cd0827f7514c40d7f22ae0c9225676c11a81e49768d45818f5dde1bcff799",
+      "sha256": "523cd0827f7514c40d7f22ae0c9225676c11a81e49768d45818f5dde1bcff799",
+      "size": 87120
     }
   ]
 }
