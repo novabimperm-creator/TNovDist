@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "personal",
-  "release": "r2026.12.28-105159",
-  "generated": "2026-12-28T05:52:08.3388762Z",
+  "release": "r2026.12.28-143354",
+  "generated": "2026-12-28T09:34:04.8072851Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -81,11 +81,11 @@
     },
     {
       "path": "2022/TNov/TNovMEPSpec.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/4f446f2628d1f4a3831df664c2c44d0477a630699b5f092652fd8c294787b2f8",
-      "sha256": "4f446f2628d1f4a3831df664c2c44d0477a630699b5f092652fd8c294787b2f8",
-      "size": 687104,
-      "version": "2.26.1215.667",
-      "commit": "2e1752b998a45b29619350e614b7b1d76727e4a8"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/78816f459275469b7bd7d9b3e29778abdb65afc03b44b05bbd5f40f78b25e445",
+      "sha256": "78816f459275469b7bd7d9b3e29778abdb65afc03b44b05bbd5f40f78b25e445",
+      "size": 705536,
+      "version": "2.26.1228.867",
+      "commit": "607e832dfe56f3ff6f7a412f4feffc64324ec07d"
     },
     {
       "path": "2022/TNov/TNovParking.dll",
@@ -232,11 +232,11 @@
     },
     {
       "path": "2027/TNov/TNovMEPSpec.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/824239189b45698beef83e7757a9cc9423545d88923461374edd66864219c7b8",
-      "sha256": "824239189b45698beef83e7757a9cc9423545d88923461374edd66864219c7b8",
-      "size": 680960,
-      "version": "2.26.1215.667",
-      "commit": "2e1752b998a45b29619350e614b7b1d76727e4a8"
+      "url": "https://tnov.pm-nova.ru/dist/blobs/5a341a5a62e6cda642e98cd37fb2093ee131597690dbcdb78f3cf8d412921a4f",
+      "sha256": "5a341a5a62e6cda642e98cd37fb2093ee131597690dbcdb78f3cf8d412921a4f",
+      "size": 699392,
+      "version": "2.26.1228.867",
+      "commit": "607e832dfe56f3ff6f7a412f4feffc64324ec07d"
     },
     {
       "path": "2027/TNov/TNovParking.dll",
@@ -1459,9 +1459,9 @@
     },
     {
       "path": "releases",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/fddb8ff05b34eb136157504e660d346789487ea9078d0a144674f8cdd61650c7",
-      "sha256": "fddb8ff05b34eb136157504e660d346789487ea9078d0a144674f8cdd61650c7",
-      "size": 87622
+      "url": "https://tnov.pm-nova.ru/dist/blobs/f0f8e75109e456587f935bb62f31c685204d90c722a1bd9332c1ef7d3bccd68b",
+      "sha256": "f0f8e75109e456587f935bb62f31c685204d90c722a1bd9332c1ef7d3bccd68b",
+      "size": 87700
     }
   ]
 }
