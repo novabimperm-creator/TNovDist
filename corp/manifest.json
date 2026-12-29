@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "channel": "corp",
-  "release": "r2026.12.29-105109",
-  "generated": "2026-12-29T05:51:09.3261466Z",
+  "release": "r2026.12.29-111433",
+  "generated": "2026-12-29T06:14:33.9509179Z",
   "files": [
     {
       "path": "2022/TNov/Npgsql.dll",
@@ -157,11 +157,11 @@
     },
     {
       "path": "2022/TNov/TNovViewsSheets.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/798e8a7244abddcb673fef61490885c02104b7adc5b7579afc738946663b4440",
-      "sha256": "798e8a7244abddcb673fef61490885c02104b7adc5b7579afc738946663b4440",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/cbf238923112ac35e4b1c6930f5b3baaa2d3276829238084998505f51c724591",
+      "sha256": "cbf238923112ac35e4b1c6930f5b3baaa2d3276829238084998505f51c724591",
       "size": 1257472,
-      "version": "2.26.1229.649",
-      "commit": "918967a2e93a4cd9159f9800ad60e79ba17a60eb"
+      "version": "2.26.1229.671",
+      "commit": "450f1e9fe7488d7698a3cb5838a942291ee63b95"
     },
     {
       "path": "2027/TNov/Npgsql.dll",
@@ -309,11 +309,11 @@
     },
     {
       "path": "2027/TNov/TNovViewsSheets.dll",
-      "url": "https://tnov.pm-nova.ru/dist/blobs/c3c6f66888f7643cd95a24242ab61631ee693674af7daff0830751bccf2d2914",
-      "sha256": "c3c6f66888f7643cd95a24242ab61631ee693674af7daff0830751bccf2d2914",
+      "url": "https://tnov.pm-nova.ru/dist/blobs/d745b86601af56ee9b8d22987a3998bb185cb95d9f983aa24e61be1e47261222",
+      "sha256": "d745b86601af56ee9b8d22987a3998bb185cb95d9f983aa24e61be1e47261222",
       "size": 1251840,
-      "version": "2.26.1229.649",
-      "commit": "918967a2e93a4cd9159f9800ad60e79ba17a60eb"
+      "version": "2.26.1229.671",
+      "commit": "450f1e9fe7488d7698a3cb5838a942291ee63b95"
     },
     {
       "path": "acad/PackageContents.xml",
